@@ -431,4 +431,4 @@ The API returns a detailed analysis of the video:
 - The PyTorch team for the deep learning framework
 - The Next.js team for the React framework
 
-### Author: Jay Mewada
+### Author: Gaural Makwana
