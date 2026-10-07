@@ -187,7 +187,7 @@ The SaaS platform provides a user-friendly interface for accessing the video sen
 
 
 ```shellscript
-git clone https://github.com/whojayy/multimodal-emotion-analyzer-with-aid-of-Video-Text-and-Voice.git
+git clone https://github.com/Gaural193/multimodal-emotion-analyzer-from-Live-Video-Audio-and-Subtitles
 cd multimodal-emotion-analyzer-with-aid-of-Video-Text-and-Voice
 ```
 
